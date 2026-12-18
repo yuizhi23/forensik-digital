@@ -1,0 +1,163 @@
+user=0 
+  Last 24 hour events (timeRange="12/17/2026, 11:51 AM – 12/18/2026, 11:51 AM" )
+    time="2026-12-18 11:40:27" type=STANDBY_BUCKET_CHANGED package=com.discord standbyBucket=10 reason=u-si flags=0x0 
+    time="2026-12-18 11:40:27" type=ACTIVITY_RESUMED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:40:41" type=ACTIVITY_PAUSED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:40:43" type=ACTIVITY_RESUMED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:44:59" type=ACTIVITY_PAUSED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:45:02" type=ACTIVITY_STOPPED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:45:23" type=ACTIVITY_RESUMED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:46:12" type=ACTIVITY_PAUSED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:46:13" type=ACTIVITY_RESUMED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:46:16" type=ACTIVITY_PAUSED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:46:17" type=ACTIVITY_RESUMED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:47:19" type=FOREGROUND_SERVICE_START package=com.discord class=com.google.android.play.core.assetpacks.ExtractionForegroundService flags=0x0 
+    time="2026-12-18 11:47:19" type=FOREGROUND_SERVICE_STOP package=com.discord class=com.google.android.play.core.assetpacks.ExtractionForegroundService flags=0x0 
+    time="2026-12-18 11:47:41" type=ACTIVITY_PAUSED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:47:42" type=ACTIVITY_STOPPED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+    time="2026-12-18 11:51:07" type=ACTIVITY_RESUMED package=com.discord class=com.discord.main.MainActivity instanceId=238027178 taskRootPackage=com.discord taskRootClass=com.discord.main.MainActivity flags=0x0 
+  In-memory daily stats
+  timeRange="12/18/2026, 11:34 – 11:51 AM" 
+    packages
+      package=com.discord totalTimeUsed="06:45" lastTimeUsed="2026-12-18 11:51:07" totalTimeVisible="06:53" lastTimeVisible="2026-12-18 11:51:07" lastTimeComponentUsed="2026-12-18 11:51:07" totalTimeFS="00:00" lastTimeFS="2026-12-18 11:47:19" appLaunchCount=6 
+    
+    ChooserCounts
+      package=com.discord 
+  In-memory weekly stats
+  timeRange="12/18/2026, 11:34 – 11:51 AM" 
+    packages
+      package=com.discord totalTimeUsed="06:45" lastTimeUsed="2026-12-18 11:51:07" totalTimeVisible="06:53" lastTimeVisible="2026-12-18 11:51:07" lastTimeComponentUsed="2026-12-18 11:51:07" totalTimeFS="00:00" lastTimeFS="2026-12-18 11:47:19" appLaunchCount=6 
+    
+    ChooserCounts
+      package=com.discord 
+  In-memory monthly stats
+  timeRange="12/5/2026, 7:01 PM – 12/18/2026, 11:51 AM" 
+    packages
+      package=com.discord totalTimeUsed="06:45" lastTimeUsed="2026-12-18 11:51:07" totalTimeVisible="06:53" lastTimeVisible="2026-12-18 11:51:07" lastTimeComponentUsed="2026-12-18 11:51:07" totalTimeFS="00:00" lastTimeFS="2026-12-18 11:47:19" appLaunchCount=6 
+    
+    ChooserCounts
+      package=com.discord 
+  In-memory yearly stats
+  timeRange="12/5/2026, 7:01 PM – 12/18/2026, 11:51 AM" 
+    packages
+      package=com.discord totalTimeUsed="06:45" lastTimeUsed="2026-12-18 11:51:07" totalTimeVisible="06:53" lastTimeVisible="2026-12-18 11:51:07" lastTimeComponentUsed="2026-12-18 11:51:07" totalTimeFS="00:00" lastTimeFS="2026-12-18 11:47:19" appLaunchCount=6 
+    
+    ChooserCounts
+      package=com.discord 
+  
+
+Usage Source=TASK_ROOT_ACTIVITY 
+
+  App Time Limits
+   User  userId=0
+ Currently Active:com.discord, 
+ Observed Entities:
+
+
+Broadcast response stats:
+  Broadcast events:
+    User 0:
+      com.google.android.googlequicksearchbox:
+        BroadcastEvent {srcUid=10223,tgtPkg=com.google.android.googlequicksearchbox,tgtUser=0,id=5}
+          +26s893ms,+30s715ms,+30s719ms
+      com.android.vending:
+        <empty>
+      com.google.android.gms:
+        <empty>
+  
+  Response stats:
+    Uid 10223:
+      User 0:
+        BroadcastEvent {srcUid=10223,tgtPkg=com.android.vending,tgtUser=0,id=5} -> stats {package=com.android.vending,id=5,broadcastsSent=1,notificationsPosted=1,notificationsUpdated=0,notificationsCancelled=0}
+        BroadcastEvent {srcUid=10223,tgtPkg=com.google.android.gms,tgtUser=0,id=5} -> stats {package=com.google.android.gms,id=5,broadcastsSent=1,notificationsPosted=1,notificationsUpdated=0,notificationsCancelled=0}
+  
+  Role holders:
+  
+  Broadcast events (most recent first):
+    broadcast:+1m36s603ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=TOP 
+    broadcast:+1m35s823ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=TOP 
+    broadcast:+1m35s728ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=TOP 
+    broadcast:+1m35s487ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=TOP 
+    broadcast:+30s719ms; srcUid=10223, tgtPkg=com.google.android.googlequicksearchbox, tgtUsr=0, id=5, state=BFGS
+    broadcast:+30s715ms; srcUid=10223, tgtPkg=com.google.android.googlequicksearchbox, tgtUsr=0, id=5, state=BFGS
+    broadcast:+28s482ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s474ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s401ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s393ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s371ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s362ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s360ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s344ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s329ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s310ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s305ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s289ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s283ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s249ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s242ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s157ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+28s130ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+27s928ms; srcUid=10223, tgtPkg=com.android.vending, tgtUsr=0, id=5, state=BTOP
+    broadcast:+27s914ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+27s278ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+26s898ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+    broadcast:+26s893ms; srcUid=10223, tgtPkg=com.google.android.googlequicksearchbox, tgtUsr=0, id=5, state=BFGS
+    broadcast:+25s622ms; srcUid=10223, tgtPkg=com.google.android.gms, tgtUsr=0, id=5, state=BTOP
+  
+  Notification events (most recent first):
+    notification:+16m37s552ms; event=<posted>, pkg=android, usr=-1
+    notification:+16m29s567ms; event=<cancelled>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+16m20s929ms; event=<cancelled>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+14m46s272ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+14m44s271ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+14m43s653ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+14m38s957ms; event=<cancelled>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+14m21s975ms; event=<cancelled>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+13m42s352ms; event=<posted>, pkg=com.google.android.dialer, usr=0
+    notification:+13m42s333ms; event=<posted>, pkg=com.google.android.dialer, usr=0
+    notification:+13m42s269ms; event=<posted>, pkg=com.google.android.dialer, usr=0
+    notification:+13m42s252ms; event=<cancelled>, pkg=com.google.android.dialer, usr=0
+    notification:+13m38s271ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+13m35s458ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+13m33s420ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+13m33s328ms; event=<posted>, pkg=com.google.android.dialer, usr=0
+    notification:+13m31s545ms; event=<cancelled>, pkg=com.google.android.dialer, usr=0
+    notification:+13m29s541ms; event=<posted>, pkg=com.google.android.dialer, usr=0
+    notification:+13m29s548ms; event=<cancelled>, pkg=com.google.android.dialer, usr=0
+    notification:+13m27s111ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+13m25s115ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+13m20s510ms; event=<updated>, pkg=com.google.android.dialer, usr=0
+    notification:+13m18s930ms; event=<posted>, pkg=com.google.android.dialer, usr=0
+    notification:+12m56s603ms; event=<updated>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m56s602ms; event=<posted>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m56s618ms; event=<cancelled>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m54s489ms; event=<updated>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m54s488ms; event=<posted>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m54s495ms; event=<cancelled>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m52s744ms; event=<posted>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m52s742ms; event=<posted>, pkg=com.google.android.apps.messaging, usr=0
+    notification:+12m51s168ms; event=<cancelled>, pkg=com.android.vending, usr=0
+    notification:+12m49s166ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m49s159ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m47s710ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m45s707ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m43s621ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m41s281ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m39s222ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m37s229ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m35s13ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m32s982ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m30s936ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m28s883ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m26s833ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m24s799ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m22s683ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m20s619ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m18s742ms; event=<updated>, pkg=com.android.vending, usr=0
+    notification:+12m16s575ms; event=<updated>, pkg=com.android.vending, usr=0
+
+User 0 App Standby States:
+  package=com.discord u=0 bucket=10 reason=u-si used=+33s612ms usedByUser=+33s612ms usedScr=+34s502ms lastPred=<uninitialized> expiryTimes=(10:-9m26s388ms) lastJob=+10m39s352ms lastInformedBucket=10 nextEstimatedLaunchTime=+23h48m45s819ms idle=n
+  
+  totalElapsedTime=+17m6s974ms
+  totalScreenOnTime=+17m6s84ms

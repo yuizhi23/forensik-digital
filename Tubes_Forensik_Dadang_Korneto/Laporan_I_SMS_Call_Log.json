@@ -1,0 +1,82 @@
+[
+  {
+    "timestamp_host": "2026-12-18 11:47:22",
+    "timestamp_emulator": "",
+    "category": "SMS",
+    "action": "Menerima SMS",
+    "target": "081200000001",
+    "detail": "Halo Yuki, jadi kumpul tugas forensik jam 2?"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:24",
+    "timestamp_emulator": "",
+    "category": "SMS",
+    "action": "Menerima SMS",
+    "target": "081200000002",
+    "detail": "Jangan lupa bawa kabel data buat akuisisi."
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:26",
+    "timestamp_emulator": "",
+    "category": "SMS",
+    "action": "Menerima SMS",
+    "target": "081200000003",
+    "detail": "Pesan rahasia: kode akses lab 404 (akan dihapus)."
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:32",
+    "timestamp_emulator": "",
+    "category": "SMS",
+    "action": "Mengirim SMS",
+    "target": "081200000001",
+    "detail": "Siap, aku lagi siapin emulator Discord buat tubes. (UI tap send=False)"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:38",
+    "timestamp_emulator": "",
+    "category": "SMS",
+    "action": "Mengirim SMS",
+    "target": "081200000002",
+    "detail": "Oke aman, kabel sama laptop sudah siap. (UI tap send=False)"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:43",
+    "timestamp_emulator": "",
+    "category": "SMS",
+    "action": "Menghapus SMS",
+    "target": "081200000003",
+    "detail": "Deleted _id=4 (rc=0 )"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:48",
+    "timestamp_emulator": "",
+    "category": "Telepon",
+    "action": "Melakukan panggilan (Outgoing Answered)",
+    "target": "081200000001",
+    "detail": "Durasi ~4 detik"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:47:57",
+    "timestamp_emulator": "",
+    "category": "Telepon",
+    "action": "Menerima panggilan (Incoming Answered)",
+    "target": "081200000002",
+    "detail": "Durasi ~4 detik"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:48:06",
+    "timestamp_emulator": "",
+    "category": "Telepon",
+    "action": "Melakukan miss call (Outgoing Cancelled)",
+    "target": "081200000003",
+    "detail": "Tidak diangkat, dicancel setelah 3 detik"
+  },
+  {
+    "timestamp_host": "2026-12-18 11:48:12",
+    "timestamp_emulator": "",
+    "category": "Telepon",
+    "action": "Menerima miss call (Incoming Missed)",
+    "target": "081200000004",
+    "detail": "Berdering 4 detik tanpa diangkat"
+  }
+]
